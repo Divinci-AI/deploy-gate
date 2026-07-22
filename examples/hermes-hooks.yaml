@@ -1,0 +1,11 @@
+# Hermes config snippet — merge into ~/.hermes/config.yaml
+#
+# hooks:
+#   pre_tool_call:
+#     - matcher: terminal
+#       command: python3 /ABSOLUTE/PATH/TO/deploy-gate/hooks/agent-hook.py
+
+hooks:
+  pre_tool_call:
+    - matcher: terminal
+      command: python3 /ABSOLUTE/PATH/TO/deploy-gate/hooks/agent-hook.py

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "hooks": {
+    "beforeShellExecution": [
+      {
+        "command": "python3 /ABSOLUTE/PATH/TO/deploy-gate/hooks/agent-hook.py",
+        "timeout": 15
+      }
+    ]
+  }
+}

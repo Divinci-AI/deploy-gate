@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deploy-gate"
+version = "0.1.0"
+description = "Coverage-aware deploy bulletin for multi-agent laptops"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Divinci AI" }]
+keywords = ["agents", "deploy", "cursor", "claude", "coordination"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Divinci-AI/deploy-gate"
+Repository = "https://github.com/Divinci-AI/deploy-gate"
+
+[project.scripts]
+deploy-gate = "deploy_gate.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["deploy_gate*"]
